@@ -1,0 +1,98 @@
+*{
+    padding : 0;
+    margin : 0;
+}
+body , html {
+    height : 100%;
+    width : 100%;
+}
+body , html{
+    background-image : url("images/BG.img.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    max-height: 100em; 
+    max-width: 100%;
+    /* height: auto;  */
+    display: block;
+}
+.heading{
+    color : white;
+    margin : 0em 99em 1em 39em;
+}
+.claculator-box{
+    /* height : 99vh;
+    width : 32.8vw; */
+    /* border : 2px solid black; */
+    /* background-color : #B0E4CC; */
+    display : flex;
+    justify-content : center;
+    position : center;
+    margin : 0em 100em 10em 31em;
+    border-radius : 2%;
+    flex-direction : column;
+    box-shadow : 10 10 20px rgb(252, 249, 249);
+    flex-wrap: wrap; 
+    gap: 10px;
+} 
+.result{
+    height : auto;
+    max-height: 50px;
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+    max-height: 300px;
+    width : 26em;
+    border : 2px solid white;
+    margin-top : 0em;
+    margin-left : 0.7em;
+    background-color : black;
+    opacity : 0.5;
+    border-radius : 9%;
+}
+.result:hover{
+    transform : scale(1,1.1);
+}
+#result{
+    color : white;
+    font-size : 2em;
+    display : flex;
+    flex-direction : row-reverse;
+    margin-right : 1em;
+    margin-top : 1.3em;
+}
+.keybord{
+    height : 31em;
+    width : 26em;
+    border : 2px solid white;
+    margin-top : 1em;
+    margin-left : 0.7em;
+    background-color : black;
+    opacity : 0.5;
+    border-radius : 2%;
+    display : flex;
+    flex-direction : row;
+}
+.key{
+    color : black;
+    height : 3em;
+    width : 3em;
+    line-height : 3em;
+    font-weight : bolder;
+    font-size : 20px;
+    border : 2px solid white;
+    margin : 1em 1em 1em 1em;
+    border-radius : 50%;
+    text-align : center;
+    position: relative;
+    z-index: 10;
+    pointer-events: auto !important;
+    cursor: pointer;
+    background-color : rgb(255, 255, 255);
+    justify-content : space-evenly;
+    flex: 1 1 20%;   
+    min-width: 60px;
+}
+.key:hover{
+    background-color : rgba(94, 67, 245, 0.397);
+    color : yellow;
+}

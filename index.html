@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULATOR</title>
+    <link rel = "stylesheet" href = "style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+     <!-- text calculator -->
+    <div class="heading"><br>
+        <h2>CALCULATOR</h2>
+    </div>
+    <!-- calculator structure -->
+    <div class="claculator-box">
+        <div class="result">
+            <p id = "result">0</p>
+        </div>
+        <!-- keybord -->
+        <div class="keybord">
+            <div class="col-1">
+                <button type="button" class = "key" id = "ac" onclick = "clearResult()">AC</button>
+                <button type="button" class = "key" id = "key-7" onclick = "seven()">7</button>
+                <button type="button" class = "key" id = "key-4" onclick = "four()">4</button>
+                <button type="button" class = "key" id = "key-1" onclick = "one()">1</button>
+                <button type="button" class = "key" id = "key-0" onclick = "zero()">0</button>
+            </div>
+            <div class="col-2">
+                <button type="button" class = "key" id = "D" onclick = "del()">D</button>
+                <button type="button" class = "key" id = "key-8" onclick = "eight()">8</button>
+                <button type="button" class = "key" id = "key-5" onclick = "five()">5</button>
+                <button type="button" class = "key" id = "key-2" onclick = "two()">2</button>
+                <button type="button" class = "key" id = "key-zz" onclick = "zz()">00</button>
+            </div>
+            <div class="col-2">
+                <button type="button" class = "key" id = "modulo " onclick = "modulo()">%</button>
+                <button type="button" class = "key" id = "key-9" onclick = "nine()">9</button>
+                <button type="button" class = "key" id = "key-6" onclick = "six()">6</button>
+                <button type="button" class = "key" id = "key-3" onclick = "three()">3</button>
+                <button type="button" class = "key" id = "dot" onclick = "dot()">.</button>
+            </div>
+            <div class="col-2">
+                <button type="button"class = "key" id = "div" onclick = "div()">/</button>
+                <button type="button" class = "key" id = "mul" onclick = "mul()">*</button>
+                <button type="button" class = "key" id = "sub" onclick = "sub()">-</button>
+                <button type="button" class = "key" id = "add" onclick = "add()">+</button>
+                <button type="button" class = "key" id = "eq" onclick = "eq()">=</button>
+            </div>
+        </div>
+        
+    </div>
+
+
+</body>
+</html>
