@@ -7,7 +7,7 @@ body , html {
     width : 100%;
 }
 body , html{
-    background-image : url("Bg.img.png");
+    background-image : url("images/Bg.img.png");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
